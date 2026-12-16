@@ -31,7 +31,7 @@ For the moment it's a very simple visual style, being all placeholder low qualit
 #### Objectives
 
 What are the objectives of the game?
-
+Knock your opponent's health down to 0 before they take out yours, and manage your stamina/mana pool to protect yourself.
 #### Play Flow
 
 How does the game flow for the game player?
@@ -113,20 +113,26 @@ If you have a HUD, what is on it?  What menus are you displaying? What is the ca
 How does the game player control the game?   What are the specific commands?
 
 ### Audio, Music, Sound Effects
+N/A
 
 ### Help System
 
-## Artificial Intelligence
+## Artificial IntelligDence
+
+N/A: There are no NPCs, it is strictly PVP
+N/A: No artificial intelligence was used
 
 ### Opponent and Enemy AI
 
-The active opponent that plays against the game player and therefore requires strategic decision making.
+N/A: There are no NPCs, it is strictly PVP
 
 ### Non-combat and Friendly Characters
 
+N/A: There are no NPCs, it is strictly PVP
+
 ### Support AI
 
-Player and Collision Detection, Path-finding.
+N/A: There are no NPCs, it is strictly PVP
 
 ## Technical
 
