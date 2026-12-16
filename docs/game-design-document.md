@@ -47,6 +47,7 @@ How does the physical universe work?
 
 #### Movement
 
+
 #### Objects
 
 How to pick them up and move them?
@@ -74,8 +75,10 @@ What are the options and how do they affect gameplay and mechanics?
 Replaying and Saving.
 
 ### Replay and Savings
+>- You can save decks you make (or decks others make) with the auto generated deck code.
 
 ### Cheats and Easter Eggs
+>- N/A: It's PvP
 
 ## The Story, Setting, and Character
 
@@ -147,7 +150,7 @@ N/A: No sound design is present in the prototype
 >- Unity
 
 ### Network requirements
->- For the moment, the game is meant to be played offline on one computer 
+>- The game can be played offline on one computer but is meant to be played online. 
 ## Game Art
 
 Key assets, how they are being developed.  Intended style.
