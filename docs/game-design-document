@@ -1,22 +1,22 @@
 # Game Design Document
 
 ## Overview
-Card Combat Champions is a strategy "turn based" game that combines card game elements with TTRPG mechanics to create a dynamic PvP experience where you try to knock your opponents health down to 0 while preserving your own health and stamina.
+>- Card Combat Champions is a strategy "turn based" game that combines TCG elements with TTRPG mechanics to create a dynamic PvP experience where you try to knock your opponents health down to 0 while preserving your own health and stamina.
 ### Game Concept
-Tabletop RPG but with dynamic turns and actions (not real time)
+>- Tabletop RPG but with dynamic turns and actions (not real time)
 ### Genre
-Strategy, Cards, PvP
+>- Strategy, Cards, PvP, Deckbuilding, Fantasy
 ### Target Audience
-People who are fans of games like D&D, Yu-Gi-Oh, Hearthstone, and a little bit of Fire Emblem.
+>- People who are fans of games like D&D, Yu-Gi-Oh, Hearthstone, and a little bit of Fire Emblem.
 ### Game Flow Summary
 
 How does the player move through the game.   Both through framing interface and the game itself.
-The game is sort of like a mixture of Yu-Gi-Oh and D&D, where you can move around on the board (a grid) and do various actions like attack and cast spells, while also being able to interrupt your opponents actions with reaction cards. Reaction cards are akin to Yu-Gi-Oh's trap cards where you have to set them on the field face down a turn in advance.
-
+>- The game is sort of like a mixture of Yu-Gi-Oh and D&D, where you can move around on the board (a grid) and do various actions like attack and cast spells, while also being able to interrupt your opponents actions with reaction cards. Reaction cards are akin to Yu-Gi-Oh's trap cards where you have to set them on the field face down a turn in advance.
+>- The idea is you build your character through the various Action, Reaction, Hex, Style, and Equipments cards you fill your deck with.
 ### Look and Feel
 
 What is the basic look and feel of the game?  What is the visual style?
-For the moment it's a very simple visual style, being all placeholder low quality asset.
+>- For the moment it's a very simple visual style, being all placeholder low quality assets. However the intention is fighting in a gladitorial arena.
 
 ## Gameplay and Mechanics
 
@@ -31,7 +31,8 @@ For the moment it's a very simple visual style, being all placeholder low qualit
 #### Objectives
 
 What are the objectives of the game?
-Knock your opponent's health down to 0 before they take out yours, and manage your stamina/mana pool to protect yourself.
+>- Knock your opponent's health down to 0 before they take out yours
+>- Manage your stamina/mana pool to protect yourself.
 #### Play Flow
 
 How does the game flow for the game player?
@@ -49,7 +50,7 @@ How does the physical universe work?
 #### Objects
 
 How to pick them up and move them?
-
+>- N/A: There are no interable objects for the prototype
 #### Actions
 
 including whatever switches and buttons, are used, interacting with objects, and what means of communication are used.
@@ -99,51 +100,57 @@ Each character should include the back story, personality, appearance, animation
 ### Playing Levels
 
 Each level should include a synopsis, the required introductory material (and how it is provided), the objectives, and the details of what happens in the level.  Depending on the game, this may include the physical description of the map, the critical path that the player needs to take, and what encounters are important or incidental.
-
+>- N/A: The game doesn't work by levels, it's a fight against another player
 ### Training level
+>- An optional tutorial where the player is walked through the mechanics by a simulated preconstructed round where the player is told what cards to play.
 
 ## Interface
 
 ### Visual System
 
 If you have a HUD, what is on it?  What menus are you displaying? What is the camera model?
-
+>- The HUD displays the cards you have in your hand, your health, stamina, and magic, currently active passive cards. You can also see how many hows cards are in your opponent's hand and field, their stamina, mana, and health.
+>- The characters are placed an a 10 by 10 grid from which they can move around on.
 ### Control System
 
 How does the game player control the game?   What are the specific commands?
+>- 
 
 ### Audio, Music, Sound Effects
-N/A
+N/A: No sound design is present in the prototype
 
 ### Help System
 
 ## Artificial IntelligDence
 
-N/A: There are no NPCs, it is strictly PVP
-N/A: No artificial intelligence was used
+>- N/A: There are no NPCs, it is strictly PVP
+>- N/A: No artificial intelligence was used
 
 ### Opponent and Enemy AI
 
-N/A: There are no NPCs, it is strictly PVP
+>- N/A: There are no NPCs, it is strictly PVP
 
 ### Non-combat and Friendly Characters
 
-N/A: There are no NPCs, it is strictly PVP
+>- N/A: There are no NPCs, it is strictly PVP
 
 ### Support AI
 
-N/A: There are no NPCs, it is strictly PVP
+>- N/A: There are no NPCs, it is strictly PVP
 
 ## Technical
 
 ### Target Hardware
+>- Any hardware can run it, it is not a very heavy game
 
 ### Development Hardware and Software (including game engine)
+>- Unity
 
 ### Network requirements
-
+>- For the moment, the game is meant to be played offline on one computer 
 ## Game Art
 
 Key assets, how they are being developed.  Intended style.
+>- Every asset is either a stock asset or drawn by me very poorly
 
 Source: [cs.unc.edu](http://wwwx.cs.unc.edu/Courses/comp585-s11/585GameDesignDocumentTemplate.docx)
