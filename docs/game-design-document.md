@@ -23,11 +23,11 @@ What is the basic look and feel of the game?  What is the visual style?
 ### Gameplay
 
 #### Game progression
-
+N/A: It's meant to be a sort of sandbox where you make your own deck with every option there is already available to you.
 #### Mission/challenge Structure
-
+N/A: The game has no missions, only PvP
 #### Puzzle Structure
-
+N/A: The game has no puzzles to solver
 #### Objectives
 
 What are the objectives of the game?
