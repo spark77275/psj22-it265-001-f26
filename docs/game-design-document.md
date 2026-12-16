@@ -51,7 +51,7 @@ How does the physical universe work?
 #### Objects
 
 How to pick them up and move them?
->- N/A: There are no interable objects for the prototype
+>- N/A: There are no interactable objects for the prototype
 #### Actions
 
 including whatever switches and buttons, are used, interacting with objects, and what means of communication are used.
