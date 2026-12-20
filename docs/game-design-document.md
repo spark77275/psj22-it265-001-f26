@@ -116,9 +116,13 @@ Replaying and Saving.
 
 Includes back story, plot elements, game progression, and cut scenes.  Cut scenes descriptions include the actors, the setting, and the storyboard or script.
 
+>- N/A: Any backstory only exists to explain the context of a match, that being the two Champions are fighting for sport
+
 ### Game World
+>- N/A: Any backstory only exists to explain the context of a match, that being the two Champions are fighting for sport
 
 #### General look and feel of the World
+>- N/A: Fantasy
 
 #### Areas
 
