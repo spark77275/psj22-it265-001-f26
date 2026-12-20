@@ -10,7 +10,7 @@
 >- People who are fans of games like D&D, Yu-Gi-Oh, Hearthstone, and a little bit of Fire Emblem.
 ### Game Flow Summary
 
-How does the player move through the game.   Both through framing interface and the game itself.
+How does the player move through the game. Both through framing interface and the game itself.
 >- The game is sort of like a mixture of Yu-Gi-Oh and D&D, where you can move around on the board (a grid) and do various actions like attack and cast spells, while also being able to interrupt your opponents actions with reaction cards. Reaction cards are akin to Yu-Gi-Oh's trap cards where you have to set them on the field face down a turn in advance.
 >- The idea is you build your character through the various Action, Reaction, Hex, Style, and Equipments cards you fill your deck with.
 ### Look and Feel
@@ -19,6 +19,8 @@ What is the basic look and feel of the game?  What is the visual style?
 >- For the moment it's a very simple visual style, being all placeholder low quality assets. However the intention is fighting in a gladitorial arena.
 
 ## Gameplay and Mechanics
+- Spend stamina to make basic actions like moving and attacking
+- Use action cards to pressure on your turn and reaction cards to sabotage on your opponents turn
 
 ### Gameplay
 
@@ -36,6 +38,12 @@ What are the objectives of the game?
 #### Play Flow
 
 How does the game flow for the game player?
+>- The core game loop is as following: 
+>- The turn player draws their cards and regains stamina
+>- Player can freely spend stamina to attack, move around, or play action cards
+>- The opposing player (who’s turn it isn’t) can spend stamina to play set reaction cards to sabotage your opponents actions
+>- The main objective of the game is knock your opponent down to 0 while protecting your hp.
+
 
 ### Mechanics
 
@@ -44,21 +52,21 @@ What are the rules to the game, both implicit and explicit.  This is the model o
 #### Physics
 
 How does the physical universe work?
+>- The game operates on a grid system with rigid body colliders and
 
 #### Movement
-
+>- Players spend 1 stamina to move space any number of times 
 
 #### Objects
 
 How to pick them up and move them?
->- N/A: There are no interactable objects for the prototype
-#### Actions
+>- N/A: There are no interactable objects for the prototype, other than the player object that can be moved by selecting a space adjacent (not diagonally) to the player character
 
 including whatever switches and buttons, are used, interacting with objects, and what means of communication are used.
 
 #### Combat
 
-If there is combat or even conflict, how is this specifically modeled?
+>- See game flow
 
 #### Economy
 
@@ -97,6 +105,8 @@ including the general description and physical characteristics as well as how it
 ### Characters
 
 Each character should include the back story, personality, appearance, animations, abilities, relevance to the story and relationship to other characters.
+>- N/A: Every "character" is meant to be a sort of canvas for the player to build who they are, how they fight, what they do
+>- A hypothetical idea for a full physical release is everyone who purchases the game set gets to order 2 free 3d printed figurines (that they design) to use for the game or just to have
 
 ## Levels
 
@@ -117,12 +127,15 @@ If you have a HUD, what is on it?  What menus are you displaying? What is the ca
 ### Control System
 
 How does the game player control the game?   What are the specific commands?
->- 
+>- Player's can click on an adjacent space to their character to move them to that spot after a confirmation any number of times as long as they have the stamina
+>- If you click on an enemy player while their in attacking range, you have to option to attack them after brief confirmation once per turn.
+>- You can play action cards from your hand on your turn, or set action and reaction cards for your oppponents turn by clicking on the card in your hand and selecting activate or set.
 
 ### Audio, Music, Sound Effects
 N/A: No sound design is present in the prototype
 
 ### Help System
+- By selecting a card in your hand or field, the text gets expanded so it's not too hard to read
 
 ## Artificial IntelligDence
 
