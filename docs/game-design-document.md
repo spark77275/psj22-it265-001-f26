@@ -123,6 +123,7 @@ Includes back story, plot elements, game progression, and cut scenes.  Cut scene
 #### Areas
 
 including the general description and physical characteristics as well as how it relates to the rest of the world (what levels use it, how it connects to other areas).
+>- Either a colosseum or a forest clearing, as this game "simulates" fantasy gladiator battles.
 
 ### Characters
 
