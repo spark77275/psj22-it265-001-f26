@@ -19,17 +19,17 @@ What is the basic look and feel of the game?  What is the visual style?
 >- For the moment it's a very simple visual style, being all placeholder low quality assets. However the intention is fighting in a gladitorial arena.
 
 ## Gameplay and Mechanics
-- Spend stamina to make basic actions like moving and attacking
-- Use action cards to pressure on your turn and reaction cards to sabotage on your opponents turn
 
 ### Gameplay
-
+- Build your deck within a minimum and maximum number of cards, with the deck also having to not exceed a certain maximum price
+- Spend stamina to make basic actions like moving and attacking
+- Use action cards to pressure on your turn and reaction cards to sabotage on your opponents turn
 #### Game progression
-N/A: It's meant to be a sort of sandbox where you make your own deck with every option there is already available to you.
+>- N/A: It's meant to be a sort of sandbox where you make your own deck with every option there is already available to you.
 #### Mission/challenge Structure
-N/A: The game has no missions, only PvP
+>- N/A: The game has no missions, only PvP
 #### Puzzle Structure
-N/A: The game has no puzzles to solver
+>- N/A: The game has no puzzles to solver
 #### Objectives
 
 What are the objectives of the game?
