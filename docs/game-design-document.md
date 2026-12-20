@@ -48,6 +48,22 @@ How does the game flow for the game player?
 ### Mechanics
 
 What are the rules to the game, both implicit and explicit.  This is the model of the universe that the game works under.  Think of it as a simulation of a world, how do all the pieces interact?  This actually can be a very large section.
+>- Before the battle starts, player's decks have to be legal
+- The decks have to fall within a certain size range, and the total stamina price of the cards within a deck cannot exceed a certain amount
+>- Players have individual stats
+- Combat: All purpose attacking stat, damage calculation and how likely attacks are to hit
+- Defense: Minor damage reduction, and how likely attacks are to hit you
+- Mobility: Affects certain action and reaction card, it's also your maximum stamina capacity
+- Endurance: It determines your health and how likely you are to resist the effects of certain hexes and actions
+- Magic: The power of your spells, you maximum mana capacity, and how much mana regenerates each round.
+- Weapon Range: How much range your character has
+- Weapon Damage: The damage range for your weapon (this gets added onto your combat modifier)
+- Weapon properties: The damage type of your weapon and if it has any extra special passives
+>- Stamina Rules: Stamina (& Mana by extension) are the resources you have to manage in order to take any action. At the start of a round, stamina regains by a flat 3 stamina while mana regenerates depending on how high your magic stat is. (REGEN = (MAG/4) + 1)
+>- There are 3 main types of cards and they all cost stamina and/or mana to play. Every card type can also be set on your turn instead of played, and set cards can be activated during your opponents turn. Every card has their cost/price written on the top[
+- Action Cards: The basic cards that you play during your turn. They tend to have one more effects that can hurt your opponent, buff yourself, reposition yourself, debuff your opponent, or some combination of the listed possibilities. If you set an action card to use on your opponents turn, activating it costs 1 extra stamina. These cards cannot be used as reactions unless they have been set facedown on the field a turn in advance.
+- Reaction Cards: Your main way of protecting yourself on your opponents turn. They have virtually no use on your turn except if you need to counter your opponents reaction, in which case you can play reaction cards from your hand. Otherwise, they are meant to sabotage your opponent on their turn by setting them facedown a turn in advance. Reaction cards cannot be activated unless the condition written on the card is met and reaction cards do not suffer a stamina penalty from being used in your opponents turn.
+- Hex Cards: 
 
 #### Physics
 
@@ -75,10 +91,12 @@ What is the economy of the game? How does it work?
 #### Screen Flow
 
 A graphical description of how each screen is related to every other and a description of the purpose of each screen.
+>- There are only a few main screens, one is for building the deck, the other is making/joining a lobby, and third is the battle screen.
 
 ### Game Options
 
 What are the options and how do they affect gameplay and mechanics?
+>- Within a turn, you have the freedom to make actions in any order and any amount as long as you have the proper resources. Outside of a battle, you can build your deck and character and completely affect your playstyle.
 
 Replaying and Saving.
 
