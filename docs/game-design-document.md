@@ -59,11 +59,15 @@ What are the rules to the game, both implicit and explicit.  This is the model o
 - Weapon Range: How much range your character has
 - Weapon Damage: The damage range for your weapon (this gets added onto your combat modifier)
 - Weapon properties: The damage type of your weapon and if it has any extra special passives
+>- Weapon Rules: Once per turn, at the cost of 3 stamina, you can make one basic attack without any additional properties. If the weapon is light or heavy, the attack costs 2 and 4 stamina respectively.
+- When an attack is made, pick a random number from 1-10 adding your combat modifier pitting it against your opponents base defense stat. If the attack roll is higher,  damage is dealt. If the defense is higher
 >- Stamina Rules: Stamina (& Mana by extension) are the resources you have to manage in order to take any action. At the start of a round, stamina regains by a flat 3 stamina while mana regenerates depending on how high your magic stat is. (REGEN = (MAG/4) + 1)
 >- There are 3 main types of cards and they all cost stamina and/or mana to play. Every card type can also be set on your turn instead of played, and set cards can be activated during your opponents turn. Every card has their cost/price written on the top[
 - Action Cards: The basic cards that you play during your turn. They tend to have one more effects that can hurt your opponent, buff yourself, reposition yourself, debuff your opponent, or some combination of the listed possibilities. If you set an action card to use on your opponents turn, activating it costs 1 extra stamina. These cards cannot be used as reactions unless they have been set facedown on the field a turn in advance.
 - Reaction Cards: Your main way of protecting yourself on your opponents turn. They have virtually no use on your turn except if you need to counter your opponents reaction, in which case you can play reaction cards from your hand. Otherwise, they are meant to sabotage your opponent on their turn by setting them facedown a turn in advance. Reaction cards cannot be activated unless the condition written on the card is met and reaction cards do not suffer a stamina penalty from being used in your opponents turn.
-- Hex Cards: 
+- Hex Cards: They can work like either actions or reactions depending on the card, but they have an additional mana cost. Hex cards tend to be more powerful than the former 2 cards.
+<- Once the battle starts both players roll initiative taking into account the mobility modifier. The winner gets to go first (and draw a card first) but the loser gets a chance to set up any facedown cards they want. Once the player who lost initiative is done setting up their field for turn 1, the player who won gets to take their turn like any other.
+<- The battle is over once one player runs out of health.
 
 #### Physics
 
